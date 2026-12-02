@@ -75,29 +75,3 @@ void number_to_digits()
     while(a != '\n');
     printf("Количество цифр, больших 5: %d\n", digits_number);
 }
-
-void home()
-{
-    int r;
-
-    puts("Отрисовка прямоугольного треугольника");
-    puts("Введите радиус описанной вокруг треугольника окружности:");
-    scanf("%d", &r);
-
-    do
-    {
-        double leg = 2 * r * cos(45 * M_PI / 180);
-        for (int y = 1; y <= round(leg); y++)
-        {
-            for (int x = 1; x <= y; x++)
-            {
-                printf("*  ");
-            }
-            puts("");
-        }
-
-        printf("Продолжить? (Да - введите любое число, Нет - введите 0)\n");
-        scanf("%d", &r);
-    }
-    while (r != 0);
-}
