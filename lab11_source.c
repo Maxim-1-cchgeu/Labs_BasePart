@@ -1,8 +1,5 @@
-#define _USE_MATH_DEFINES
-
 #include <stdio.h>
 #include <locale.h>
-#include <math.h>
 
 #define N 10
 #define FUNCTION_START 2.0
@@ -17,9 +14,9 @@ int main()
 {
     setlocale(LC_CTYPE, "RUS.UTF-8");
 
-    // simple_array();
+    simple_array();
     puts("");
-    // tabulation();
+    tabulation();
     puts("");
     home();
 
