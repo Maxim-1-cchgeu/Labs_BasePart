@@ -13,7 +13,6 @@ void function_calc();
 void calculate_sin();
 double sin_n(double x, int n);
 double sin_eps(double x, double eps);
-void number_to_digits();
 void calculate_individual();
 double individual_n(double x, int n);
 double individual_eps(double x, double eps);
