@@ -1,8 +1,5 @@
-#define _USE_MATH_DEFINES
-
 #include <stdio.h>
 #include <locale.h>
-#include <math.h>
 
 #define ROW 9
 #define COL 9
@@ -12,8 +9,6 @@
 void piphagor();
 void individual_triangle();
 void number_to_digits();
-void individual();
-void home();
 
 int main()
 {
@@ -24,8 +19,6 @@ int main()
     individual_triangle();
     puts("");
     number_to_digits();
-    puts("");
-    home();
 
     return 0;
 }
