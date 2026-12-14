@@ -53,10 +53,10 @@ double* full_elements(double *ptr_array, int n)
 
 int put_elements(double *ptr_array, int n)
 {
-    printf("Элементы массива");
+    printf("Элементы массива:\n");
     for (int i = 0; i < n; i++)
     {
-        printf("array[%d] = %f", i+1, ptr_array[i]);
+        printf("  array[%d] = %f\n", i+1, ptr_array[i]);
     }
 
     return 0;
@@ -88,10 +88,7 @@ int find_element(double *ptr_array, int n, double element)
 {
     for (int i = 0; i < n; i++)
     {
-        if (ptr_array[i] == element)
-        {
-            return i;
-        }
+        if (ptr_array[i] == element) return i;
     }
        
     return -1;
@@ -105,10 +102,7 @@ double find_max(double *ptr_array, int n, int k)
     
     for (int i = 1; i <= k; i++)
     {
-        if (ptr_array[i] > max)
-        {
-            max = ptr_array[i];
-        }
+        if (ptr_array[i] > max) max = ptr_array[i];
     }
 
     return max;
