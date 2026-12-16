@@ -16,10 +16,6 @@ double sin_eps(double x, double eps);
 void calculate_individual();
 double individual_n(double x, int n);
 double individual_eps(double x, double eps);
-void home();
-double area_triangle(double a, double h);
-int get_legs();
-void draw_triangle(int a, int b, char ch);
 double fa(double x);
 double fb(double x);
 
@@ -32,8 +28,6 @@ int main()
     calculate_sin();
     puts("");
     calculate_individual();
-    puts("");
-    home();
 
     return 0;
 }
@@ -191,35 +185,4 @@ double individual_eps(double x, double eps)
     }
 
     return result;
-}
-
-void home()
-{
-    int a = 30;
-    int b = 6;
-    char ch = '*';
-    printf("Площадь треугольника: %f\n", area_triangle((double)a, (double)b));
-    draw_triangle(a, b, ch);
-}
-
-double area_triangle(double a, double h)
-{
-    return a * h / 2;
-}
-
-int get_legs()
-{
-    return 1;
-}
-
-void draw_triangle(int a, int b, char ch)
-{
-    for (int i = 1; i <= b; i++)
-    {
-        for (int j = 1; j <= i * a / b; j++)
-        {
-            printf("%c", ch);
-        }
-        printf("\n");
-    }
 }
