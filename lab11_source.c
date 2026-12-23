@@ -8,7 +8,6 @@
 void simple_array();
 void tabulation();
 double fun_calc(int i);
-void home();
 
 int main()
 {
@@ -77,35 +76,4 @@ void tabulation()
 double fun_calc(int i)
 {
     return FUNCTION_START + (FUNCTION_END - FUNCTION_START) / 100 * i;
-}
-
-#define n 4
-void home()
-{
-    int numbers[n];
-    int first_pos_idx = -1;
-    int last_pos_idx = -1;
-
-    int temp;
-    for (int i = 0; i < n; i ++)
-    {
-        printf("numbers[%d] = ", i);
-        scanf("%d", &temp);
-        numbers[i] = temp;
-
-        if (temp >= 0)
-        {
-            last_pos_idx = i;
-            if (first_pos_idx < 0)
-                first_pos_idx = i;
-        }
-    }
-
-    int sum = 0;
-    for (int i = first_pos_idx + 1; i < last_pos_idx; i++)
-    {
-        sum += numbers[i];
-    }
-    
-    printf("Сумма: %d", sum);
 }
