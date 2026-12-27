@@ -5,7 +5,6 @@ void simple_pointers(void);
 void l(void);
 void d(void);
 void byte_output(void);
-void home(void);
 
 int main(void)
 {
@@ -18,9 +17,7 @@ int main(void)
     d();
     puts("");
     byte_output();
-    puts("");
-    home();
-
+    
     return 0;
 }
 
@@ -99,19 +96,4 @@ void byte_output(void)
     {
         printf("%.2x\n", *a);
     }
-}
-
-void home(void)
-{
-    short *ptr;
-    unsigned char *a;
-    a = (unsigned char *)(ptr + 1);
-
-    int size = 0;
-    for (; a > (unsigned char *)ptr; a--)
-    {
-        size += 1;
-    }
-
-    printf("Размер переменной: %d Б", size);
 }
