@@ -11,13 +11,10 @@ int count_elements(int *matrix);
 int count_pairs(int *matrix);
 void find_max(int *matrix);
 
-void home();
-
 int main()
 {
     setlocale(LC_CTYPE, "RUS.UTF-8");
 
-    home();
     int rows;
     printf("Введите количество строк > ");
     scanf("%d", &rows);
@@ -67,13 +64,6 @@ int main()
             min_element = array[search_row+1][j];
     }
     printf("Минимальный элемент в строке: %f\n", min_element);
-    
-
-
-
-
-
-
 
     int matrix[MATRIX_SIZE][MATRIX_SIZE];
     full_matrix(*matrix);
@@ -189,22 +179,4 @@ void find_max(int *matrix)
     }
 
     printf("Самый нижний максимальный элемент находится в (%d; %d)\n", max_r + 1, max_c + 1);
-}
-
-
-#define ROWS 25
-#define SEATS 36
-#define CHECKED_ROW 12
-void home()
-{
-    int hall[ROWS][SEATS] = { [CHECKED_ROW - 1] = {0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1, 0} };
-
-    int sold_tickets = 0;
-    for (int j = 0; j < SEATS; j++)
-    {
-        if (hall[CHECKED_ROW - 1][j] == 1)
-            sold_tickets++;
-    }
-
-    printf("Число проданных билетов на места в 12-м ряду: %d\n", sold_tickets);
 }
