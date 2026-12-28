@@ -7,6 +7,7 @@ int task2(void);
 double *full_elements(double *ptr_array, int size);
 double *calc_elements(double *ptr_array, int size);
 int put_elements(double *ptr_array, int size);
+double *insert(double *ptr_arr, int *size, int index, double num);
 int delete_k(double *ptr_arr, int size, int k);
 
 int main(void)
@@ -144,6 +145,28 @@ int task2(void)
 
     free(ptr_array);
     return 0;
+}
+
+double *insert(double *ptr_arr, int *size, int index, double num)
+{
+    int size_n = (*size) + 1;
+    if (ptr_arr == NULL)
+        return NULL;
+    
+    double *ptr_arr_n = (double *)realloc(ptr_arr, size_n * sizeof(double));
+    if (ptr_arr_n == NULL)
+        return ptr_arr;
+    
+    ptr_arr = ptr_arr_n;
+    for (int i = size_n - 1; i > index; i--)
+    {
+        ptr_arr[i] = ptr_arr[i - 1];
+    }
+    
+    ptr_arr[index] = num;
+    *size = size_n;
+    
+    return ptr_arr;
 }
 
 int delete_k(double *ptr_arr, int size, int k)
